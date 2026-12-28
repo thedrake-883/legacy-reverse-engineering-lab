@@ -1,4 +1,4 @@
-# ADR 0001: Introduce Characterization Tests Before Refactoring
+# ADR 0002: Introduce Characterization Tests Before Refactoring
 
 ## Status
 Accepted
