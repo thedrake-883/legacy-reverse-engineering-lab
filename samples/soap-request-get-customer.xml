@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:leg="http://example.com/legacy/customer">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <leg:GetCustomerRequest>
+            <leg:CustomerId>CUST-10492</leg:CustomerId>
+            <leg:IncludeInactive>false</leg:IncludeInactive>
+            <leg:RequestDate>2026-12-28</leg:RequestDate>
+        </leg:GetCustomerRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
