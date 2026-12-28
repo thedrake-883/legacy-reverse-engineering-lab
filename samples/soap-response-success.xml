@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:leg="http://example.com/legacy/customer">
+    <soapenv:Body>
+        <leg:GetCustomerResponse>
+            <leg:StatusCode>00</leg:StatusCode>
+            <leg:Customer>
+                <leg:Id>CUST-10492</leg:Id>
+                <leg:FullName>Mario Rossi</leg:FullName>
+                <leg:Email>mario.rossi@example.com</leg:Email>
+                <leg:Notes></leg:Notes>
+                <leg:RegistrationDate>28/12/2021</leg:RegistrationDate>
+                <leg:CreditLimit>1500.50</leg:CreditLimit>
+            </leg:Customer>
+        </leg:GetCustomerResponse>
+    </soapenv:Body>
+</soapenv:Envelope>
