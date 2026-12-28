@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:reg="http://example.com/legacy/registry">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <reg:LookupRecordRequest>
+            <reg:RecordCode>REG-10492</reg:RecordCode>
+            <reg:IncludeArchived>false</reg:IncludeArchived>
+            <reg:RequestDate>2026-12-28</reg:RequestDate>
+        </reg:LookupRecordRequest>
+    </soapenv:Body>
+</soapenv:Envelope>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:reg="http://example.com/legacy/registry">
+    <soapenv:Body>
+        <reg:LookupRecordResponse>
+            <reg:StatusCode>00</reg:StatusCode>
+            <reg:Record>
+                <reg:Code>REG-10492</reg:Code>
+                <reg:DisplayName>Mario Rossi</reg:DisplayName>
+                <reg:Status>ACTIVE</reg:Status>
+                <reg:UpdatedAt>28/12/2026</reg:UpdatedAt>
+                <reg:Notes></reg:Notes>
+            </reg:Record>
+        </reg:LookupRecordResponse>
+    </soapenv:Body>
+</soapenv:Envelope>
